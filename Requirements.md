@@ -1,7 +1,7 @@
 ## UPBGE 
 You need UPBGE. Blender with Game engine.
 
-![](https://github.com/cfcarbonaro/digForSim_ASP/blob/additional-stuff/urban_scale.png)
+
 ## Scales
 
 [[https://github.com/cfcarbonaro/DigForSim/blob/main/Ressources/Pictures/intersects.png]]
@@ -13,4 +13,4 @@ You need UPBGE. Blender with Game engine.
 
 | Domestic scale | Regional scale |
 |------------|-------------|
-| h | j |
+| ![](https://github.com/cfcarbonaro/digForSim_ASP/blob/additional-stuff/urban_scale.png) | j |
