@@ -20,3 +20,6 @@ You need UPBGE. Blender with Game engine.
 
 ![potsdam_bb](https://user-images.githubusercontent.com/33135210/138605760-8a27525e-0e74-45bf-98f3-86d6ff314b44.png)
 
+ <video width="320" controls>
+  <source src="https://user-images.githubusercontent.com/33135210/138605760-8a27525e-0e74-45bf-98f3-86d6ff314b44.png" type="video/mp4">
+</video> 
