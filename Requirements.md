@@ -13,4 +13,4 @@ You need UPBGE. Blender with Game engine.
 
 | Domestic scale | Regional scale |
 |------------|-------------|
-| < ![](https://github.com/cfcarbonaro/digForSim_ASP/blob/additional-stuff/urban_scale.png) />  | j |
+| <img ![](https://github.com/cfcarbonaro/digForSim_ASP/blob/additional-stuff/urban_scale.png) />  | j |
