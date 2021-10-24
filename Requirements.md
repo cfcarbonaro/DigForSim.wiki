@@ -4,6 +4,8 @@ You need UPBGE. Blender with Game engine.
 
 ## Scales
 
+![The text](https://github.com/cfcarbonaro/DigForSim/tree/main/Ressources/Pictures/intersects.png)
+
 | Urban scale      | Neighborhood scale      |
 |------------|-------------|
 | <img src="https://github.com/cfcarbonaro/DigForSim/tree/main/Ressources/Pictures/intersects.png" width="350" title="Intersection of radio cells"> | <img src="https://github.com/cfcarbonaro/DigForSim/tree/main/Ressources/Pictures//create_agents.png" width="350" title="Example for neighborhood scale. I use this primarily for testing."> |
