@@ -8,7 +8,7 @@ You need UPBGE. Blender with Game engine.
 
 | Urban scale      | Neighborhood scale      |
 |------------|-------------|
-| h | u |
+| [[https://github.com/cfcarbonaro/DigForSim/blob/main/Ressources/Pictures/intersects.png]] | u |
 
 
 | Domestic scale | Regional scale |
