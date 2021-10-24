@@ -6,7 +6,7 @@ You need UPBGE. Blender with Game engine.
 
 | Urban scale      | Neighborhood scale      |
 |------------|-------------|
-| <img src="https://github.com/cfcarbonaro/digForSim_ASP/additional-stuff/urban_scale.png" width="350" title="Example for urban scale"> | <img src="https://github.com/cfcarbonaro/digForSim_ASP/additional-stuff/neighborhood_scale.png" width="350" title="Example for neighborhood scale. I use this primarily for testing."> |
+| <img src="../main/intersects.png" width="350" title="Intersection of radio cells"> | <img src="../main/create_agents.png" width="350" title="Example for neighborhood scale. I use this primarily for testing."> |
 
 
 | Domestic scale | Regional scale |
