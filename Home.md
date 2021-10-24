@@ -9,4 +9,4 @@ You need UPBGE, which is fork of Blender that still contains the game engine.
 You can find [BlenderGIS](https://github.com/domlysz/BlenderGIS) on Github.
 
 # Scales
-[![IMAGE](https://i9.ytimg.com/vi/iO-bw8Lyhlo/mq2.jpg?sqp=CLzv1osG&rs=AOn4CLBhmZ8eDlHD2xKx0-6iOuCizpDStA)]
+[![IMAGE ALT](https://i9.ytimg.com/vi/iO-bw8Lyhlo/mq2.jpg?sqp=CLzv1osG&rs=AOn4CLBhmZ8eDlHD2xKx0-6iOuCizpDStA)]
