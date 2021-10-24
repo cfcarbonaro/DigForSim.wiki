@@ -25,6 +25,6 @@ You need UPBGE. Blender with Game engine.
 </video> 
 
 
-[![IMAGE ALT TEXT](http://img.youtube.com/vi/_ZVUkbUzRpI/0.jpg)](http://www.youtube.com/watch?v=_ZVUkbUzRpI "Video Title")
+[![IMAGE ALT TEXT](http://img.youtube.com/vi/_ZVUkbUzRpI/1.jpg)](http://www.youtube.com/watch?v=_ZVUkbUzRpI "Video Title")
 
 
