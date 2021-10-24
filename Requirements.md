@@ -4,7 +4,7 @@ You need UPBGE. Blender with Game engine.
 
 ## Scales
 
-[https://github.com/cfcarbonaro/DigForSim/tree/main/Ressources/Pictures/intersects.png]
+[[https://github.com/cfcarbonaro/DigForSim/tree/main/Ressources/Pictures/intersects.png]]
 
 | Urban scale      | Neighborhood scale      |
 |------------|-------------|
