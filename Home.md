@@ -41,4 +41,8 @@ we use the game engine to reconstruct the possible movements ( using the navigat
 
 For this "translation" we first need the script [readFacts.py](https://github.com/cfcarbonaro/DigForSim/blob/main/Blender/Scripts/readFacts.py) as startup script and then the script [getPath.py](https://github.com/cfcarbonaro/DigForSim/blob/main/Blender/Scripts/getPath.py), which gets the single vertices of a path on the Navigation mesh and also calculates velocities necessary to go on these paths during fixed times.
 
+## Intersections
+In particular for radio cells, there is sometimes the possibility to track a mobile phone's location more precisely by calculating the intersection of two (or more) radio cells detecting the phone at the same time. The next picture shows in different shades of green the sending areas of radio cells and their overlap. 
+
+
 
