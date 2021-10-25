@@ -22,7 +22,7 @@ An example for a Python dictionary is:
 ```
 Reading these dictionaries with the script [readDicts.py](https://github.com/cfcarbonaro/DigForSim/blob/main/Blender/Scripts/readDicts.py) yields a scene like:
 
-[[ https://github.com/cfcarbonaro/DigForSim/blob/main/Ressources/Pictures/create_agents.png \| width=600px ]]
+[[ https://github.com/cfcarbonaro/DigForSim/blob/main/Ressources/Pictures/create_agents.png \| width=500px ]]
 ## Calculate velocities 
 Starting from statements made by persons it might be useful to translate these utterances to actions inside the simulation. Starting with a simple file containing facts like
 ```
@@ -43,6 +43,7 @@ For this "translation" we first need the script [readFacts.py](https://github.co
 
 ## Intersections
 In particular for radio cells, there is sometimes the possibility to track a mobile phone's location more precisely by calculating the intersection of two (or more) radio cells detecting the phone at the same time. The next picture shows in different shades of green the sending areas of radio cells and their overlap. 
+[[ https://github.com/cfcarbonaro/DigForSim/blob/main/Ressources/Pictures/intersects.png \| width=500px ]]
 
 
 
