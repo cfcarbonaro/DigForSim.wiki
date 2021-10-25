@@ -22,4 +22,4 @@
 [domestic]: https://github.com/cfcarbonaro/DigForSim/wiki/Domestic
 [neighbor]: https://github.com/myproject/wiki/Home
 [urban]: https://github.com/myproject/wiki/Home
-[regional]: https://github.com/myproject/wiki/Domestic##regional
+[regional]: https://github.com/myproject/wiki/Domestic##regional-domain
