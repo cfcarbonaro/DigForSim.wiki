@@ -1,3 +1,0 @@
-## Requirements
-
-Whatever I need.
