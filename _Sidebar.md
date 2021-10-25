@@ -20,7 +20,7 @@
 
 
 [domestic]: https://github.com/cfcarbonaro/DigForSim/wiki/Domestic
-[neighbor]: https://github.com/myproject/wiki/Home
-[urban]: https://github.com/myproject/wiki/Home
+[neighbor]: https://github.com/cfcarbonaro/DigForSim/wiki/Domestic#neighborhood-domain
+[urban]: https://github.com/cfcarbonaro/DigForSim/wiki/Domestic#urban-domain
 [regional]: https://github.com/cfcarbonaro/DigForSim/wiki/Domestic#regional-domain
 
