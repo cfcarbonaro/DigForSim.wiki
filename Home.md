@@ -8,7 +8,9 @@ You need UPBGE, which is fork of Blender that still contains the game engine.
 ## BlenderGIS
 You can find [BlenderGIS](https://github.com/domlysz/BlenderGIS) on Github.
 
-# Scales
+# Domains
+## Domestic
+Put pic here.
 
 # Modules
 Here I give a collection of some modules that can be used in different scenarios of the DigForSim framework.
