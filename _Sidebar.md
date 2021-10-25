@@ -13,7 +13,7 @@
 
 # Modules
 * [Setup scenes][setup_scenes]
-* [Calculate velocities][calc_velocs]
+* [Calculate velocities][calc_veloc]
 
 # Reasoning
 ## Clingo
