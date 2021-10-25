@@ -14,6 +14,7 @@
 # Modules
 * [Setup scenes][setup_scenes]
 * [Calculate velocities][calc_veloc]
+* [Intersections][intersects]
 
 # Reasoning
 ## Clingo
@@ -30,3 +31,5 @@
 
 [setup_scenes]: https://github.com/cfcarbonaro/DigForSim/wiki/Setup-of-scenes
 [calc_veloc]: https://github.com/cfcarbonaro/DigForSim/wiki/Calculate-velocities
+
+[intersects]: https://github.com/cfcarbonaro/DigForSim/wiki/Intersections
