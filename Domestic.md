@@ -10,7 +10,7 @@ This domain is for single buildings or building complexes like from companies et
 
 
 ## Urban domain
-[[ https://github.com/cfcarbonaro/DigForSim/blob/main/Ressources/Pictures/urban.png \| width=500px ]]
+[[ https://github.com/cfcarbonaro/DigForSim/blob/main/Ressources/Pictures/urban_scale.png \| width=500px ]]
 
 
 ## Regional domain
