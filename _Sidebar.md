@@ -13,7 +13,7 @@
 
 # Modules
 * [Setup scenes][setup_scenes]
-
+* [Calculate velocities][calc_velocs]
 
 # Reasoning
 ## Clingo
@@ -29,3 +29,4 @@
 [regional]: https://github.com/cfcarbonaro/DigForSim/wiki/Domains#regional-domain
 
 [setup_scenes]: https://github.com/cfcarbonaro/DigForSim/wiki/Setup-of-scenes
+[calc_veloc]: https://github.com/cfcarbonaro/DigForSim/wiki/Calculate-velocities
