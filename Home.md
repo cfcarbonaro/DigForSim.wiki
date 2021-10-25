@@ -20,7 +20,8 @@ An example for a Python dictionary is:
 { 'surname':'Anna', 'name':'Xing', 'age':42, 'mobilePhone':2 }
 { 'surname':'Lucas', 'name':'Guterres', 'age':56, 'mobilePhone':31 }
 ```
-
+Reading these dictionaries with the script ... yields a scene like:
+![image](https://github.com/cfcarbonaro/DigForSim/blob/main/Ressources/Pictures/create_agents.png)
 
 ## Calculate velocities 
 Starting from statements made by persons it might be useful to translate these utterances to actions inside the simulation. Starting with a simple file containing facts like
