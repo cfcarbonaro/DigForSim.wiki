@@ -7,3 +7,11 @@ This domain is for single buildings or building complexes like from companies et
 
 ## Neighborhood domain
 [[ https://github.com/cfcarbonaro/DigForSim/blob/main/Ressources/Pictures/neighborhood_scale.png \| width=500px ]]
+
+
+## Urban domain
+[[ https://github.com/cfcarbonaro/DigForSim/blob/main/Ressources/Pictures/urban.png \| width=500px ]]
+
+
+## Regional domain
+[[ https://github.com/cfcarbonaro/DigForSim/blob/main/Ressources/Pictures/regional.png \| width=500px ]]
