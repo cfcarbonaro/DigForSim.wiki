@@ -4,11 +4,10 @@
 
 # Usage
 ## Domains
-* [Domains][domains]
-### Domestic
-### Neighborhood
-### Urban
-### Regional
+* [Domestic][domestic]
+* [Neighborhood][neighbor]
+* [Urban][urban]
+* [Regional][regional]
 
 # Configuration
 
@@ -20,7 +19,7 @@
 
 
 
-[domains]: https://github.com/myproject/wiki/Home
-
-
-
+[domestic]: https://github.com/myproject/wiki/Home
+[neighbor]: https://github.com/myproject/wiki/Home
+[urban]: https://github.com/myproject/wiki/Home
+[regional]: https://github.com/myproject/wiki/Home
