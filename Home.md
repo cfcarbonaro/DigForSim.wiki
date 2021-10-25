@@ -22,11 +22,7 @@ An example for a Python dictionary is:
 ```
 Reading these dictionaries with the script [readDicts.py](https://github.com/cfcarbonaro/DigForSim/blob/main/Blender/Scripts/readDicts.py) yields a scene like:
 
-
-<img src="https://github.com/cfcarbonaro/DigForSim/blob/main/Ressources/Pictures/create_agents.png" width="200" \>
-
-
-[[ https://github.com/cfcarbonaro/DigForSim/blob/main/Ressources/Pictures/create_agents.png \| width=500px ]]
+[[ https://github.com/cfcarbonaro/DigForSim/blob/main/Ressources/Pictures/create_agents.png \| width=600px ]]
 ## Calculate velocities 
 Starting from statements made by persons it might be useful to translate these utterances to actions inside the simulation. Starting with a simple file containing facts like
 ```
