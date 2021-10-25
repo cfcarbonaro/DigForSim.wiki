@@ -21,12 +21,12 @@ An example for a Python dictionary is:
 { 'surname':'Lucas', 'name':'Guterres', 'age':56, 'mobilePhone':31 }
 ```
 Reading these dictionaries with the script ... yields a scene like:
-|------|
+
 
 <img src="https://github.com/cfcarbonaro/DigForSim/blob/main/Ressources/Pictures/create_agents.png" width="200" \>
 
 
-[[ https://github.com/cfcarbonaro/DigForSim/blob/main/Ressources/Pictures/create_agents.png \| width=200px ]]
+[[ https://github.com/cfcarbonaro/DigForSim/blob/main/Ressources/Pictures/create_agents.png \| width=400px ]]
 ## Calculate velocities 
 Starting from statements made by persons it might be useful to translate these utterances to actions inside the simulation. Starting with a simple file containing facts like
 ```
