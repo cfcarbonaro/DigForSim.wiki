@@ -6,4 +6,4 @@ This domain is for single buildings or building complexes like from companies et
 
 
 ## Neighborhood domain
-[[ https://github.com/cfcarbonaro/DigForSim/blob/main/Ressources/Pictures/Neighborhood_scale.png \| width=500px ]]
+[[ https://github.com/cfcarbonaro/DigForSim/blob/main/Ressources/Pictures/neighborhood_scale.png \| width=500px ]]
