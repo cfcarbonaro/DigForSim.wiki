@@ -1,6 +1,6 @@
 # Requirements
-## [UPBGE]
-## BlenderGIS
+* [UPBGE][upbge]
+* [BlenderGIS][blendergis]
 
 # Usage
 ## Domains
@@ -22,6 +22,8 @@
 # Scripts
 
 
+[upbge]: https://github.com/cfcarbonaro/DigForSim/wiki/UPBGE
+[upbge]: https://github.com/cfcarbonaro/DigForSim/wiki/BlenderGIS
 
 
 [domestic]: https://github.com/cfcarbonaro/DigForSim/wiki/Domains
