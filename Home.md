@@ -27,5 +27,6 @@ we use the game engine to reconstruct the possible movements ( using the navigat
 |------------|
 | [![IMAGE ALT TEXT](http://img.youtube.com/vi/iO-bw8Lyhlo/0.jpg)](http://www.youtube.com/watch?v=iO-bw8Lyhlo "Different velocities calculated according to configuration file.") | 
 
+The translation employs the script [readFacts.py](https://github.com/cfcarbonaro/DigForSim/blob/main/Blender/Scripts/readFacts.py)
 
 
