@@ -28,4 +28,4 @@
 [urban]: https://github.com/cfcarbonaro/DigForSim/wiki/Domains#urban-domain
 [regional]: https://github.com/cfcarbonaro/DigForSim/wiki/Domains#regional-domain
 
-[setup_scenes]: https://github.com/cfcarbonaro/DigForSim/wiki/Setup-scenes
+[setup_scenes]: https://github.com/cfcarbonaro/DigForSim/wiki/Setup-of-scenes
