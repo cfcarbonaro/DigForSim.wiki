@@ -39,6 +39,6 @@ we use the game engine to reconstruct the possible movements ( using the navigat
 |------------|
 | [![IMAGE ALT TEXT](http://img.youtube.com/vi/iO-bw8Lyhlo/0.jpg)](http://www.youtube.com/watch?v=iO-bw8Lyhlo "Different velocities calculated according to configuration file.") | 
 
-The translation employs the script [readFacts.py](https://github.com/cfcarbonaro/DigForSim/blob/main/Blender/Scripts/readFacts.py)
+For this "translation" we first need the script [readFacts.py](https://github.com/cfcarbonaro/DigForSim/blob/main/Blender/Scripts/readFacts.py) as startup script and then the script [getPath.py](https://github.com/cfcarbonaro/DigForSim/blob/main/Blender/Scripts/getPath.py), which gets the single vertices of a path on the Navigation mesh and also calculates velocities necessary to go on these paths during fixed times.
 
 
