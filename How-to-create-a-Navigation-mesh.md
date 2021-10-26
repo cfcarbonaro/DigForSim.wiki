@@ -44,3 +44,19 @@ Therefore, check the whole surface of the new mesh. Delete the redundant edges.
 * The Navmesh should now look something like this (with edge-selection in Edit-mode):
 
 \includegraphics[width=10cm]{../Pictures/screenshot_navmesh_3.png} 
+
+### Test: Setting agent manually on NavMesh
+
+* Add e.g. two \textit{spheres} (could be anything) to the scene
+* Example game-logic for first agent (Sphere):
+
+\includegraphics[width=\textwidth]{../Pictures/game_logic.png}
+ 
+where the target is the second agent (Sphere.001) and the NavMesh's name is Navmesh.
+Sensor and Actuator are connected via And-Controller. Later, here will be a Python-Controller for more advanced logic. After starting the game engine it looks like this (red line because of Visualize-checkbox):
+
+\includegraphics[width=10cm]{../Pictures/game_test.png}
+
+* Seems to work! If it looks like this, one can start to develop the simulation.
+
+
