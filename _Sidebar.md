@@ -2,6 +2,7 @@
 * [UPBGE][upbge]
 * [BlenderGIS][blendergis]
 * [Unity3d (optional)][unity3d]
+* [clingo][clingoL]
 
 # Usage
 ## Configuration
@@ -34,6 +35,7 @@
 [upbge]: https://github.com/cfcarbonaro/DigForSim/wiki/UPBGE
 [blendergis]: https://github.com/cfcarbonaro/DigForSim/wiki/BlenderGIS
 [unity3d]: https://github.com/cfcarbonaro/DigForSim/wiki/Unity3d
+[clingoL]: https://potassco.org/
 
 [domestic]: https://github.com/cfcarbonaro/DigForSim/wiki/Domains
 [neighbor]: https://github.com/cfcarbonaro/DigForSim/wiki/Domains#neighborhood-domain
