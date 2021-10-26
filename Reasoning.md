@@ -1,5 +1,5 @@
 ## Reasoning
-If we continue with the last tracked facts of Lucas Guterres we can build a first theory. E.g. in the first time steps there's always the same location - for the moment one time step means one second. At least when regarding this time resolution we can deduce that Lucas isn't moving.
+If we continue with the exemplary tracked [[facts of Lucas Guterres https://github.com/cfcarbonaro/DigForSim/blob/main/Examples/Output/Lucas_Guterres.lp ]] we can build a first theory. E.g. in the first time steps there's always the same location - for the moment one time step means one second. At least when regarding this time resolution we can deduce that Lucas isn't moving.
 Not moving might be called _staying_.
 ```
 { staying( T, T'-T, loc(X,Y), P ) ; unknown_path( T, T'-T, P) } = 1 
