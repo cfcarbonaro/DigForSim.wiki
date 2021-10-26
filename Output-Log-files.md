@@ -1,9 +1,10 @@
 ## Output Log-files
 ### A priori facts
 The first output files are going to be produced already before the simulation starts. In fact, it's more a question of how to look on it, because the only difference to a configuration file would be the syntax used. But here I assume, that the output file will be something that _clingo_ understands. 
-For example, while setting up the scene we can write all facts that are a priori known to a file like `initial\_facts.lp`.
+For example, while setting up the scene we can write all facts that are a priori known to a file like `initial_facts.lp`.
 
 |A priori facts for clingo |
+|------|
 ```
 radioCell( "Radio Cell.002", loc(-612,-447), radius(1400) ).
 radioCell( "Radio Cell.001", loc(395,-267), radius(300) ).
