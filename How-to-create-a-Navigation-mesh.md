@@ -1,12 +1,14 @@
-##How to create a NavMesh
+## How to create a NavMesh
 Creating a working Navigation Mesh is hard work. You need experience, patience and luck.
 Lets start:
-###Import OSM-file to Blender
-\begin{enumerate}
+### Import OSM-file to Blender
+
 *  Open new scene. delete default cube (and default plane).
 * Snap cursor to center.
-* Import buildings from OSM-file. Without extrusion!\\ \vspace{0.05cm}\\
-\includegraphics[width=6cm]{../Pictures/osm_import.png} \\ 
+* Import buildings from OSM-file. Without extrusion!
+
+\includegraphics[width=6cm]{../Pictures/osm_import.png} 
+
 *  Sometimes buildings are extruded (despite the fact, that "extrusion by levels" is unchecked too). I deleted those buildings.
 * Extrude now, from zero to five in z-direction (5m).
 * _Edit-mode_. Select all. Mesh-> clean up-> remove doubles
@@ -19,7 +21,7 @@ Lets start:
 * (optional) maybe also possible the other way around: first select plane, then buildings 
 * Move rest to other layer...
 
-###Clear Topology
+### Clear Topology
 Now the next part, which is very individual. 
 
 * _Edit-mode_. Select all. Mesh-> clean up-> remove doubles (again)
