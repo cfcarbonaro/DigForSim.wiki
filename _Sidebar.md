@@ -7,6 +7,7 @@
 # Usage
 ## Configuration
 * [How to create a Navmesh][navmesh]
+* [Time/Dimensions][https://github.com/cfcarbonaro/DigForSim/wiki/Settings]
 ## Output files
 * [Output files][output]
 
