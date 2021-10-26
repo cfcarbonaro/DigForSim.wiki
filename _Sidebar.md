@@ -16,6 +16,7 @@
 * [Setup scenes][setup_scenes]
 * [Calculate velocities][calc_veloc]
 * [Intersections][intersects]
+* [External calculations with Python][external]
 
 # Reasoning
 ## Clingo
@@ -34,5 +35,7 @@
 
 [setup_scenes]: https://github.com/cfcarbonaro/DigForSim/wiki/Setup-of-scenes
 [calc_veloc]: https://github.com/cfcarbonaro/DigForSim/wiki/Calculate-velocities
+[intersects]: https://github.com/cfcarbonaro/DigForSim/wiki/Intersections
+[external]: https://github.com/cfcarbonaro/DigForSim/wiki/External-calculation-with-Python
 
 [intersects]: https://github.com/cfcarbonaro/DigForSim/wiki/Intersections
