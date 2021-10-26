@@ -3,7 +3,7 @@ The BlenderGIS addon adjusts the Blender scene to the right dimensions. In the s
 Having this realistic makes it easier to use as velocity measure SI-units, i.e. m/s. (As long time scale of the simulation is set to 1. )
 
 ### Time
-We want to represent time as integers, because _clingo_ needs to. Moreover, an integer representation is easier to read. There is one script I call [universalTime.py] that gets the game engine time and cuts it down using the `floor()` function of the `math` module. 
+We want to represent time as integers, because _clingo_ needs to. Moreover, an integer representation is easier to read. There is one script I call [universalTime.py](https://github.com/cfcarbonaro/DigForSim/blob/main/Blender/Scripts/universalTime.py) that gets the game engine time and cuts it down using the `floor()` function of the `math` module. 
 ```
 time_scale = 1 # x-fache Geschwindigkeit    
 bge.logic.setTimeScale(time_scale)
