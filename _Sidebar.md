@@ -4,7 +4,10 @@
 * [Unity3d (optional)][unity3d]
 
 # Usage
+## Configuration
 * [How to create a Navmesh][navmesh]
+## Output files
+* [Output files][output]
 
 ## Domains
 * [Domestic][domestic]
@@ -12,7 +15,9 @@
 * [Urban][urban]
 * [Regional][regional]
 
-# Configuration
+# Reasoning
+## Clingo
+* [Simple ideas][reasoning]
 
 # Modules
 * [Setup scenes][setup_scenes]
@@ -20,8 +25,8 @@
 * [Intersections][intersects]
 * [External calculations with Python][external]
 
-# Reasoning
-## Clingo
+
+
 
 # Scripts
 
@@ -36,6 +41,9 @@
 [regional]: https://github.com/cfcarbonaro/DigForSim/wiki/Domains#regional-domain
 
 [navmesh]: https://github.com/cfcarbonaro/DigForSim/wiki/How-to-create-a-Navigation-mesh
+[output]: https://github.com/cfcarbonaro/DigForSim/wiki/Output-log-files
+
+[reasoning]: https://github.com/cfcarbonaro/DigForSim/wiki/Reasoning
 
 [setup_scenes]: https://github.com/cfcarbonaro/DigForSim/wiki/Setup-of-scenes
 [calc_veloc]: https://github.com/cfcarbonaro/DigForSim/wiki/Calculate-velocities
