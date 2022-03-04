@@ -16,3 +16,4 @@ overlap_bool = radioCell_1.intersects(radioCell_2)
 
 overlap_geom = radioCell_1.intersection(radioCell_2)
 ```
+[Operators.py](https://github.com/cfcarbonaro/DigForSim/blob/main/Addon/Operators.py)
