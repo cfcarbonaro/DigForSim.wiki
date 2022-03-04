@@ -24,3 +24,11 @@ In line 11 the script prints the integer time to the console. I use the auxiliar
 4.3.2022
 Blender does not support arbitrary keys and elements in custom property dictionaries. Therefore, we need to convert datetime-objects (from Python datetime module) first to string type, then reconvert it, if necessary.
 We choose the date-format as `%Y-%m-%d %H` so that also the string can be compared (and sorted) with the `<` operator.
+
+
+```
+import datetime
+t = datetime.datetime(2022, 1, 4, 4, 10, 12)  # default format "%Y-%m-%d %H:%M:%S"
+t_str = t.strftime("%Y-%d-%m %H:%M:%S")
+t_new = datetime.datetime.strptime(t_str, "%Y-%d-%m %H:%M:%S")
+```
