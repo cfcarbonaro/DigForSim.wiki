@@ -1,6 +1,5 @@
 # Requirements
 * [UPBGE][upbge]
-* [Dig-For-Sim Addon][dfs_addon]
 * [BlenderGIS][blendergis]
 * [Unity3d (optional)][unity3d]
 * [clingo][clingoL]
