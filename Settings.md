@@ -32,3 +32,4 @@ t = datetime.datetime(2022, 1, 4, 4, 10, 12)  # default format "%Y-%m-%d %H:%M:%
 t_str = t.strftime("%Y-%d-%m %H:%M:%S")
 t_new = datetime.datetime.strptime(t_str, "%Y-%d-%m %H:%M:%S")
 ```
+For time intervals we suggest `datetime.timedelta`. 
