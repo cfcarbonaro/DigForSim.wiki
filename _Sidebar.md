@@ -18,7 +18,7 @@
 * [Regional][regional]
 
 ## OpenStreetMap
-* [Domestic][domestic]
+* [OpenStreetMap][osm]
 
 # Reasoning
 ## Clingo
