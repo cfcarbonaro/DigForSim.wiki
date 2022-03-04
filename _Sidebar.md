@@ -17,6 +17,9 @@
 * [Urban][urban]
 * [Regional][regional]
 
+## OpenStreetMap
+* [Domestic][domestic]
+
 # Reasoning
 ## Clingo
 * [Simple ideas][reasoning]
@@ -54,3 +57,6 @@
 [external]: https://github.com/cfcarbonaro/DigForSim/wiki/External-calculation-with-Python
 
 [intersects]: https://github.com/cfcarbonaro/DigForSim/wiki/Intersections
+[osm]: https://github.com/cfcarbonaro/DigForSim/wiki/Open-street-map 
+
+
