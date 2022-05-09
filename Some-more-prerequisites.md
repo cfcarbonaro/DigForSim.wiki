@@ -10,3 +10,4 @@ cd /path/to/upbge-3.xxx/3.0/python/bin
 ./python3.9 -m pip install pyproj
 
 ```
+* Link https://wiki.openstreetmap.org/wiki/OSMPythonTools
